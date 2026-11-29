@@ -2,7 +2,7 @@
 define('DB_HOST', '127.0.0.1');
 define('DB_NAME', 'jogo');
 define('DB_USER', 'root');
-define('DB_PASS', ''); // Padrão do XAMPP é senha vazia
+define('DB_PASS', '');
 
 define('FILE_USUARIOS', __DIR__ . '/usuários.txt');
 define('FILE_PERGUNTAS', __DIR__ . '/perguntas.txt');
