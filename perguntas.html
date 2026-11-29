@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciar Perguntas</title>
+</head>
+<body>
+    <a href="index.html">⬅ Voltar ao Menu</a>
+    <h2>Gerenciamento de Perguntas e Respostas</h2>
+    <p id="mensagem"></p>
+
+    <h3 id="titulo-form">Criar Nova Pergunta</h3>
+    <form id="form-pergunta">
+        <input type="hidden" id="acao" name="acao" value="criar">
+        <input type="hidden" id="id" name="id" value="">
+
+        <label for="tipo">Tipo de Pergunta:</label>
+        <select id="tipo" name="tipo">
+            <option value="multipla_escolha">Múltipla Escolha</option>
+            <option value="texto">Texto</option>
+        </select><br><br>
+
+        <label for="enunciado">Enunciado / Pergunta:</label><br>
+        <textarea id="enunciado" name="enunciado" rows="3" cols="50" required></textarea><br><br>
+
+        <div id="campos-multipla">
+            <h4>Opções de Resposta:</h4>
+            <div id="lista-opcoes"></div>
+            <small>* Marque a alternativa correta.</small><br><br>
+        </div>
+
+        <div id="campos-texto" style="display: none;">
+            <label for="resposta_texto">Resposta Esperada (Texto):</label><br>
+            <textarea id="resposta_texto" name="resposta_texto" rows="2" cols="50"></textarea><br><br>
+        </div>
+
+        <button type="submit" id="btn-salvar">Salvar Pergunta</button>
+        <button type="button" id="btn-cancelar" style="display: none;">Cancelar Edição</button>
+    </form>
+
+    <hr>
+
+    <div id="buscar-uma">
+        <h3>Buscar Uma Pergunta por ID (Requisito 6)</h3>
+        <input type="number" id="busca-id" min="1" placeholder="Digite o ID">
+        <button type="button" id="btn-buscar-id">Buscar Pergunta</button>
+        <div id="detalhes-pergunta"></div>
+    </div>
+
+    <hr>
+
+    <h3>Lista de todas as Perguntas</h3>
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tipo</th>
+                <th>Enunciado</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tabela-perguntas"></tbody>
+    </table>
+
+    <script src="perguntas.js"></script>
+</body>
+</html>

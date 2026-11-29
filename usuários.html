@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Usuários</title>
+</head>
+<body>
+    <a href="index.html">⬅ Voltar ao Menu</a>
+    <h2>Gerenciamento de Usuários</h2>
+    <p id="mensagem"></p>
+
+    <form id="form-usuario">
+        <input type="hidden" id="acao" name="acao" value="criar">
+        <input type="hidden" id="id" name="id" value="">
+
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <button type="submit" id="btn-salvar">Cadastrar</button>
+        <button type="button" id="btn-cancelar" style="display: none;">Cancelar</button>
+    </form>
+
+    <h3>Lista de Usuários</h3>
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="tabela-usuários"></tbody>
+    </table>
+
+    <script src="usuários.js"></script>
+</body>
+</html>
